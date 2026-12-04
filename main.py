@@ -9,6 +9,7 @@ import os
 ENTRY = "Petrichor"
 
 assert ENTRY.strip() and len(ENTRY.split()) == 1 and len(ENTRY) <= 280
+# Petrichor: the smell of earth after rain — one word, one whole memory.
 
 
 def main():
